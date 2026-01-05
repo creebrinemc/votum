@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Votum - Create a List</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/appwrite@13.0.0/dist/appwrite.js"></script>
+</head>
+<body>
+    <header id="main-nav">
+        </header>
+
+    <main class="page-content">
+        <h2>✍️ Create a New Votum List</h2>
+        
+        <div id="auth-status-message">
+            <p>Checking login status and limits...</p>
+        </div>
+        
+        <div id="create-form-container" style="display: none;">
+            <p id="list-limit-info" class="limit-status"></p>
+            <p id="list-people-limit-info" class="limit-status"></p>
+            
+            <form id="create-list-form">
+                <input type="text" id="list-title" placeholder="List Title (e.g., Best Classmates)" required>
+                <textarea id="list-description" placeholder="A brief description for voters..."></textarea>
+                
+                <div id="people-inputs">
+                    <input type="text" class="person-name" placeholder="Person 1 Name" required>
+                </div>
+                
+                <button type="button" id="add-person-btn">+ Add Another Person</button>
+                <br><br>
+                
+                <label>
+                    <input type="checkbox" id="is-anonymous"> Publish Anonymously
+                </label>
+                <button type="submit" id="publish-btn">Publish List</button>
+            </form>
+        </div>
+
+    </main>
+
+    <script type="module" src="js/appwrite-config.js"></script>
+    <script type="module" src="js/auth.js"></script>
+    <script type="module" src="js/create.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Votum - My Account</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/appwrite@13.0.0/dist/appwrite.js"></script>
+</head>
+<body>
+    <header id="main-nav">
+        </header>
+
+    <main class="page-content">
+        <h2>👤 My Votum Account</h2>
+        <div id="account-details">
+            <p>Username: <span id="user-username-display">Loading...</span></p>
+            <p>Email: <span id="user-email-display">Loading...</span></p>
+            <p>Subscription Status: <span id="subscription-status" class="limit-status">Loading...</span></p>
+            <button id="upgrade-button" style="display: none;">Upgrade to Plus</button>
+        </div>
+        
+        <section>
+            <h3>My Created Lists (<span id="lists-created-count">0</span>)</h3>
+            <ul id="my-lists-display">
+                </ul>
+        </section>
+    </main>
+
+    <script type="module" src="js/appwrite-config.js"></script>
+    <script type="module" src="js/auth.js"></script>
+    <script type="module" src="js/account.js"></script>
+</body>
+</html>
